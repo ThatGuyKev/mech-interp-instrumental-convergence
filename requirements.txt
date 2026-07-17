@@ -1,0 +1,13 @@
+numpy
+pandas
+torch
+matplotlib
+tqdm
+transformer_lens
+transformers
+scikit-learn
+scipy
+openai
+python-dotenv
+datasets
+jupyter
